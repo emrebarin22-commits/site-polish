@@ -172,3 +172,15 @@ Left as is: small inline text links inside sentences (allowed by WCAG 2.5.8); th
 - City guides for London, Barcelona, Berlin and Amsterdam cover where to eat, how to find a flat and nightlife. Each item cites a source and was checked 2 Dec 2026. Closed venues (Watergate) are left out.
 - "Bize ulaş" pop-up in the lower right: a message form, an e-mail fallback and the FAQ. Migration 0004 adds contact_messages (anyone sends, admins read, 5 per hour per address), and admins see them under Yönetim → Mesajlar.
 - Tests: 187 UI checks and the SQL scenarios pass. This branch includes İstanbul and the help button from feature/istanbul-help.
+
+## 2 Dec 2026: release to main (TURKANOMAD 95ae4da)
+
+- Backups:
+  - branches `backup/2026-12-02-live-main` (1189983) and `backup/2026-12-02-grid-home` (c33a423); tag pushes were refused by the proxy
+  - zip of the live page and its code (`index-C_yU3TMI.js`)
+- All cities are open (migration 0005).
+- Expert request on every professionals list; planned pilot events with "İlgileniyorum"; highlights alternate right/left.
+- The owner asked for invented member counts and ratings; I declined.
+- Instead, empty communities show an official figure with its source (Berlin city; England & Wales and Netherlands country level; nothing for Barcelona) or "Yeni açılıyor · ilk üyelerden ol". Cities without a rating show "Yeni · ilk puanı sen ver".
+- FTP deploy reports success but still lands in a folder the site does not serve, so the live site is unchanged. The owner got `turkanomad-canli-2026-12-02.zip` to upload by hand.
+- The owner must run migrations 0003–0005 in Supabase.
