@@ -184,3 +184,5 @@ Left as is: small inline text links inside sentences (allowed by WCAG 2.5.8); th
 - Instead, empty communities show an official figure with its source (Berlin city; England & Wales and Netherlands country level; nothing for Barcelona) or "Yeni açılıyor · ilk üyelerden ol". Cities without a rating show "Yeni · ilk puanı sen ver".
 - FTP deploy reports success but still lands in a folder the site does not serve, so the live site is unchanged. The owner got `turkanomad-canli-2026-12-02.zip` to upload by hand.
 - The owner must run migrations 0003–0005 in Supabase.
+
+- 2 Dec: rotating hero (highlights out of the grid) merged to TURKANOMAD main e90f864, deploy branch 9910d37. The FTP deploy succeeded but the site is still unchanged (wrong folder); the owner got turkanomad-canli-2026-12-02b.zip.
