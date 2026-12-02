@@ -158,3 +158,17 @@ Left as is: small inline text links inside sentences (allowed by WCAG 2.5.8); th
 - Before/after: `unslop-desktop.png`, `unslop-mobile.png`.
 
 - 26 Nov: unslop pass merged to TURKANOMAD main (1189983); deploy branch built (cab1573). The FTP deploy failed again because the secrets are missing; the owner received turkanomad-canli-2026-11-26.zip to upload by hand.
+
+## 2 Dec 2026: grid homepage, city guides, contact pop-up (TURKANOMAD branch `feature/grid-home-guides`, 1d8e461)
+
+- The world map was removed entirely: code, satellite images, map data and build scripts.
+- Keşfet for guests now has:
+  - hero
+  - four highlight tiles (events with the next one named, Turkish-speaking professionals, plan your route, city guides)
+  - the city grid with search and filters
+  - the pro sign-up and sponsored card
+  - the landing sections
+- Members still land on their own city.
+- City guides for London, Barcelona, Berlin and Amsterdam cover where to eat, how to find a flat and nightlife. Each item cites a source and was checked 2 Dec 2026. Closed venues (Watergate) are left out.
+- "Bize ulaş" pop-up in the lower right: a message form, an e-mail fallback and the FAQ. Migration 0004 adds contact_messages (anyone sends, admins read, 5 per hour per address), and admins see them under Yönetim → Mesajlar.
+- Tests: 187 UI checks and the SQL scenarios pass. This branch includes İstanbul and the help button from feature/istanbul-help.
