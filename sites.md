@@ -5,7 +5,6 @@ Then tell Claude: "polish the sites in sites.md" (or name one).
 
 ## Queue
 
-- https://turkanomad.com
 
 <!-- example:
 - https://example.com — portfolio, keep the brand colors
@@ -14,6 +13,6 @@ Then tell Claude: "polish the sites in sites.md" (or name one).
 ## Done
 
 - almilatanitim (uploaded zip): fonts, buttons, smaller hero, white only, 2026-12-03 (see sites/almilatanitim/notes.md)
-
+- https://turkanomad.com — demo in demos/turkanomad-com (2026-11-19)
 - https://www.aglongevity.com: audit and polish demo, 2026-11-19 (see sites/aglongevity-com/notes.md)
 
